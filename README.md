@@ -197,6 +197,8 @@
 - [Mullvad VPN Client](https://github.com/mullvad/mullvadvpn-app) - Mullvad VPN app written in Rust
 - [fakio](https://github.com/SerhoLiu/fakio) - lightweight secure tunnel proxy.
 - [firecracker](https://github.com/firecracker-microvm/firecracker) - Secure and fast microVMs for serverless computing.
+- [n01d-forge](https://github.com/bad-antics/n01d-forge) - Secure cross-platform image burner with LUKS/VeraCrypt encryption
+- [n01d-machine](https://github.com/bad-antics/n01d-machine) - Secure VM manager with sandboxing, Tor, VPN and network isolation
 
 <br/>
 
