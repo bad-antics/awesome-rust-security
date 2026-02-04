@@ -197,6 +197,7 @@
 - [Mullvad VPN Client](https://github.com/mullvad/mullvadvpn-app) - Mullvad VPN app written in Rust
 - [fakio](https://github.com/SerhoLiu/fakio) - lightweight secure tunnel proxy.
 - [firecracker](https://github.com/firecracker-microvm/firecracker) - Secure and fast microVMs for serverless computing.
+- [NullSec Discord Shield](https://github.com/bad-antics/nullsec-discord-shield) - Discord token hardening and anti-theft protection with AES-256-GCM encrypted vault, memory obfuscation, and grabber detection.
 
 <br/>
 
